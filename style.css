@@ -1,0 +1,171 @@
+@font-face {
+    font-family: "HankenGrotesk-Medium";
+    src: url("./assets/fonts/static/HankenGrotesk-Medium.ttf");
+}
+
+* {
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+    font-size: 18px;
+    font-family:"HankenGrotesk-Medium" ;
+}
+ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+li {
+    padding-left: 0;
+}
+
+.container{
+    display: flex;
+    flex-direction: column;
+}
+.score-pannel {
+    text-align: center;
+    background: linear-gradient(
+  to bottom,
+  hsl(252, 100%, 67%),
+  hsl(241, 81%, 54%)
+);    
+    padding-block: 34px;
+    border-radius: 0 0 30px 30px;
+}
+.your-result {
+   
+    font-weight: bold;
+    color:hsl(241, 100%, 89%);
+
+}
+
+.circle{
+   
+    width: 150px;
+    height: 150px;
+    margin: 16px auto;
+    padding: 30px;
+    border-radius: 50%;
+    background: linear-gradient(
+  to bottom,
+  hsla(256, 72%, 46%, 1),
+  hsla(241, 72%, 46%, 0)
+);  
+}
+.circle p{
+    margin: 0px;
+    font-size: 18px;
+    color:hsl(241, 100%, 79%);
+}
+.circle span{
+    font-weight: bold;
+    font-size: 3rem;
+    color:white;
+}
+
+.great{
+    color: hsl(221, 100%, 96%);
+    font-size: 1.2rem;
+    font-weight: bold;
+    margin-block: 12px;
+}
+.statement{
+    color:hsl(241, 100%, 89%);
+    font-size: 15px;
+    padding-inline: 24px;
+
+}
+
+.summary-pannel{
+    padding: 24px;   
+}
+.summary-pannel p:first-child{
+    color:hsl(224, 30%, 27%);
+    font-weight: bold;
+}
+.summary-pannel ul {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    margin-block: 20px;
+}
+.summary-pannel ul li {
+ display: flex;
+ gap: 14px;
+ padding: 12px;
+ border-radius: 10px;
+}
+.score{
+    margin-left: auto;
+    color:hsla(224, 30%, 27%, 0.677);
+}
+.summary-pannel ul li span span{
+   color:hsl(224, 30%, 27%);
+   font-weight: bold;
+}
+
+.red{
+color: hsl(0, 100%, 67%);
+}
+.yellow{
+
+    color: hsl(39, 100%, 56%);
+}
+.green{
+
+    color: hsl(166, 100%, 37%);
+}
+.blue{
+    color: hsl(234, 85%, 45%);
+}
+.bg-red{
+    background-color: hsla(0, 100%, 67%, 0.06);
+}
+.bg-yellow{
+    background-color: hsla(39, 100%, 56%, 0.06);
+}
+.bg-green{
+    background-color: hsla(166, 100%, 37%, 0.06);
+}
+.bg-blue{
+    background-color: hsla(0234, 85%, 45%, 0.06);
+}
+
+.btn{
+    display: block;
+    background-color: cadetblue;
+   border-radius: 50px;
+   width: 100%;
+   padding-block: 10px;
+   border:none;
+   font-weight: bold;
+   color:white;
+   background-color: hsl(224, 30%, 27%);
+}
+
+@media screen and (min-width:1080px) {
+    .container{
+        flex-direction: row ;
+        width: 600px;
+        background-color: white;
+        border-radius: 30px;
+    }
+    .score-pannel{
+        border-radius: 30px
+    }
+    .summary-pannel{
+        width: 100%;
+        padding-left: 40px;
+       
+    }
+    
+    body{
+        height: 100vh;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        background-color: hsl(241, 100%, 89%);
+    }
+}
